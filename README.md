@@ -2,28 +2,28 @@
 ### Quality Assurance Automation Engineer
 
 ## About Me
-Computer Science Graduate from Iowa State University currently working as a Quality Assurance Automation Engineer with experience building full-stack applications. I’m seeking a position as a software engineer where I can apply my background and continue to grow as a professional.
+Computer Science Graduate from Iowa State University currently working as a Quality Assurance Automation Engineer with experience building full-stack applications. I'm seeking a position as a software engineer where I can apply my background and continue to grow as a professional.
 
 ## Tech Stack
 Languages: Python, Java, JavaScript, HTML, CSS, SQL
 
-Frameworks: Node.js, Express.js, Spring Boot, FastAPI, LlamaIndex, Streamlit
+Frameworks: Spring Boot , Express.js, FastAPI, Streamlit, LlamaIndex
 
-Libraries: React, Bootstrap, Thymeleaf
+Libraries: React, Vite, Thymeleaf, Yjs, Socket.IO
 
-Databases: PostgreSQL, MySQL, SQLite, Qdrant
+Databases: MySQL, SQLite, Qdrant
 
-Developer Tools: Git, GitHub, Docker, Postman
+Developer Tools: Docker, Maven, Node.js, Git, GitHub, Postman
 
 ## Projects
-### [LedgerBank](https://github.com/mohamedaradaib/LedgerBank.git)
+### [LedgerBank](https://github.com/mohamedaradaib/LedgerBank)
 A bank application focused on secure transactions, account management, and user-centered financial workflows.
 
-### [Real-Time Collaborative Editor](https://github.com/mohamedaradaib/Real-Time-Collaborative-Editor.git)
+### [Real-Time Collaborative Editor](https://github.com/mohamedaradaib/Real-Time-Collaborative-Editor)
 A real-time collaborative editor designed for multi-user collaboration and seamless team workflows.
 
-### [RAG System](https://github.com/mohamedaradaib/RAG-System.git)
+### [RAG System](https://github.com/mohamedaradaib/RAG-System)
 AI-powered retrieval and chat workflow built to provide contextual answers from data using retrieval-augmented generation.
 
 ## Connect
-I’m open to Software Engineering opportunities. Feel free to reach out to me.
+I'm open to Software Engineering opportunities. Feel free to reach out to me.

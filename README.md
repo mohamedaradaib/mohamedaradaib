@@ -5,7 +5,7 @@
 Computer Science Graduate from Iowa State University currently working as a Quality Assurance Automation Engineer with experience building full-stack applications. I'm seeking a position as a software engineer where I can apply my background and continue to grow as a professional.
 
 ## Tech Stack
-Languages: Python, Java, JavaScript, HTML, CSS, SQL
+Languages: Python, Java, JavaScript, TypeScript, HTML, CSS, SQL
 
 Frameworks: Spring Boot , Express.js, FastAPI, Streamlit, LlamaIndex
 

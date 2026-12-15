@@ -17,10 +17,13 @@ Developer Tools: Docker, Maven, Node.js, Git, GitHub, Postman
 
 ## Projects
 ### [LedgerBank](https://github.com/mohamedaradaib/LedgerBank)
+Java/Spring app for banking operations and cash-flow reporting.
 
 ### [Real-Time Collaborative Editor](https://github.com/mohamedaradaib/Real-Time-Collaborative-Editor)
+JavaScript/React app for live document collaboration.
 
-### [Team Workflow Platform](https://github.com/mohamedaradaib/Team-Workflow-Platform)
+### [Enterprise Integration Platform](https://github.com/mohamedaradaib/Enterprise-Integration-Platform)
+Python/FastAPI app for reliable data integration and delivery tracking.
 
 ## Connect
 I'm open to Software Engineering opportunities. Feel free to reach out to me.

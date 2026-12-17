@@ -7,7 +7,7 @@ Computer Science Graduate from Iowa State University currently working as a Qual
 ## Tech Stack
 Languages: Python, Java, JavaScript, TypeScript, HTML, CSS, SQL
 
-Frameworks: Spring Boot , Express.js, FastAPI, Streamlit, LlamaIndex
+Frameworks: Spring Boot, Express.js, FastAPI, Streamlit, LlamaIndex
 
 Libraries: React, Vite, Thymeleaf, Yjs, Socket.IO
 

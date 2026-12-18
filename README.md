@@ -17,12 +17,12 @@ Developer Tools: Docker, Maven, Node.js, Git, GitHub, GitLab, Postman
 
 ## Projects
 ### [LedgerBank](https://github.com/mohamedaradaib/LedgerBank)
-A bank application for managing financial operations and creating financial reports.
+A bank application for managing accounts, transactions, and overall finances.
 
-### [Real-Time Collaborative Editor](https://github.com/mohamedaradaib/Real-Time-Collaborative-Editor)
-A collaborative editor where users can write documents in real time.
+### [Real-Time Collaborative Platform](https://github.com/mohamedaradaib/Real-Time-Collaborative-Platform)
+A collaborative platform where users can create and share documents.
 
-### [Enterprise Integration Platform](https://github.com/mohamedaradaib/Enterprise-Integration-Platform)
+### [Data Integration Tool](https://github.com/mohamedaradaib/Data-Integration-Tool)
 A platform for reliable data integration and delivery.
 
 ## Connect

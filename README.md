@@ -11,7 +11,7 @@ Frameworks: Spring Boot, Express.js, FastAPI, Streamlit, LlamaIndex
 
 Libraries: React, Vite, Thymeleaf, Yjs, Socket.IO
 
-Databases: MySQL, PostgreSQL, SQLite, Qdrant
+Databases: PostgreSQL, MySQL, Microsoft SQL Server, SQLite, Qdrant
 
 Developer Tools: Docker, Maven, Node.js, Git, GitHub, GitLab, Postman
 

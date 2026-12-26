@@ -5,15 +5,13 @@
 Computer Science Graduate from Iowa State University currently working as a Quality Assurance Automation Engineer with experience building full-stack applications. I'm seeking a position as a software engineer where I can apply my background and continue to grow as a professional.
 
 ## Tech Stack
-Languages: Python, Java, JavaScript, TypeScript, C#, HTML, CSS, SQL
+Languages: Python, Java, TypeScript, JavaScript, C#, SQL, HTML, CSS
 
-Frameworks: Spring Boot, Express.js, FastAPI, Streamlit, LlamaIndex
+Frameworks & Libraries: Spring Boot, FastAPI, React, ASP.NET Core, Node.js, Express.js, LlamaIndex, Socket.IO, Yjs, Streamlit, Thymeleaf
 
-Libraries: React, Vite, Thymeleaf, Yjs, Socket.IO
+Databases: PostgreSQL, Microsoft SQL Server, MySQL, SQLite, Qdrant
 
-Databases: PostgreSQL, MySQL, Microsoft SQL Server, SQLite, Qdrant
-
-Developer Tools: Docker, Maven, Node.js, Git, GitHub, GitLab, Postman
+Developer Tools: Git, Docker, Vite, GitHub, GitLab, Maven, Postman
 
 ## Projects
 ### [LedgerBank](https://github.com/mohamedaradaib/LedgerBank)

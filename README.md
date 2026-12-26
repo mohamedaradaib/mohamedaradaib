@@ -7,21 +7,21 @@ Computer Science Graduate from Iowa State University currently working as a Qual
 ## Tech Stack
 Languages: Python, Java, TypeScript, JavaScript, C#, SQL, HTML, CSS
 
-Frameworks & Libraries: Spring Boot, FastAPI, React, ASP.NET Core, Node.js, Express.js, LlamaIndex, Socket.IO, Yjs, Streamlit, Thymeleaf
+Frameworks & Libraries: Spring Boot, FastAPI, React, ASP.NET Core, Node.js, Express.js
 
-Databases: PostgreSQL, Microsoft SQL Server, MySQL, SQLite, Qdrant
+Databases: PostgreSQL, Microsoft SQL Server, MySQL, SQLite
 
-Developer Tools: Git, Docker, Vite, GitHub, GitLab, Maven, Postman
+Developer Tools: Git, Docker, GitHub, GitLab, Postman
 
 ## Projects
 ### [LedgerBank](https://github.com/mohamedaradaib/LedgerBank)
 A bank application for managing accounts, transactions, and overall finances.
 
 ### [Real-Time Collaborative Platform](https://github.com/mohamedaradaib/Real-Time-Collaborative-Platform)
-A collaborative platform where users can create and share documents.
+A collaborative application where users can create and share documents.
 
 ### [Data Integration Tool](https://github.com/mohamedaradaib/Data-Integration-Tool)
-A platform for reliable data integration and delivery.
+Application for reliable data integration and delivery.
 
 ## Connect
 I'm open to Software Engineering opportunities. Feel free to reach out to me.

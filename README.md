@@ -20,7 +20,7 @@ A bank application for managing accounts, transactions, and overall finances.
 ### [Real-Time Collaborative Platform](https://github.com/mohamedaradaib/Real-Time-Collaborative-Platform)
 A collaborative application where users can create and share documents.
 
-### [Data Integration Tool](https://github.com/mohamedaradaib/Data-Integration-Tool)
+### [Data Integration Application](https://github.com/mohamedaradaib/Data-Integration-Application)
 Application for reliable data integration and delivery.
 
 ## Connect

@@ -2,16 +2,16 @@
 ### Quality Assurance Automation Engineer
 
 ## About Me
-Computer Science Graduate from Iowa State University and Quality Assurance Automation Engineer with experience building full-stack applications. I'm seeking a position as a Software Engineer where I can apply my background and continue to grow as a professional.
+Computer Science Graduate from Iowa State University and Quality Assurance Automation Engineer with hands-on experience building full-stack applications. I'm seeking a position as a Software Engineer where I can apply my experience in Software Development.
 
 ## Tech Stack
 Languages: Python, Java, TypeScript, JavaScript, C#, SQL, HTML, CSS
 
-Frameworks & Libraries: Spring Boot, FastAPI, React, ASP.NET Core, Node.js, Express.js
+Frameworks & Libraries: Spring Boot, FastAPI, React, ASP.NET Core, Next.js, Node.js, Express.js
 
-Databases: PostgreSQL, Microsoft SQL Server, MySQL, SQLite
+Databases: PostgreSQL, Microsoft SQL Server, MySQL
 
-Developer Tools: Git, Docker, GitHub, GitLab, Postman
+Developer Tools: Git, GitHub Actions, Docker, Microsoft Azure, Postman
 
 ## Projects
 ### [LedgerBank](https://github.com/mohamedaradaib/LedgerBank)

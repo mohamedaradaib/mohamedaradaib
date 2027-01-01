@@ -11,17 +11,17 @@ Frameworks & Libraries: Spring Boot, FastAPI, React, ASP.NET Core, Next.js, Node
 
 Databases: PostgreSQL, Microsoft SQL Server, MySQL
 
-Developer Tools: Git, GitHub Actions, Jenkins, Docker, Microsoft Azure, Postman
+Developer Tools: Git, GitHub Actions, Docker, Microsoft Azure, Postman
 
 ## Projects
 ### [LedgerBank](https://github.com/mohamedaradaib/LedgerBank)
-A finance application for managing accounts, deposits, withdrawals, and transaction history.
+A finance application for managing accounts, expenses, and transaction history.
 
 ### [Real-Time Collaborative Platform](https://github.com/mohamedaradaib/Real-Time-Collaborative-Platform)
-A collaborative application where users can create and share documents.
+A collaborative application where users can create documents and chat.
 
 ### [Data Integration Application](https://github.com/mohamedaradaib/Data-Integration-Application)
-An application for reliable data integration and delivery.
+An application for data integration and delivery.
 
 ## Connect
 I'm open to Software Engineering opportunities. Feel free to reach out to me.
